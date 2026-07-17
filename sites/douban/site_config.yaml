@@ -1,0 +1,17 @@
+---
+name: "豆瓣电影Top250"
+entry_url: "https://movie.douban.com/top250?start=0&filter="
+js_render:
+  enabled: false
+proxy: ""
+headers:
+  Referer: "https://movie.douban.com/"
+  Accept-Encoding: ""
+pagination:
+  type: "url_params"
+  param_name: "start"
+  start_from: 0
+  max_pages: 10
+delay_range: [1, 2]
+output:
+  format: "excel"

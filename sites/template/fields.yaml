@@ -1,0 +1,12 @@
+---
+fields:
+  标题:
+    selector: "h1.product-title::text"
+    type: "css"
+  价格:
+    selector: "span.price::text"
+    type: "css"
+  描述:
+    selector: "desc"
+    type: "jsonpath"
+---

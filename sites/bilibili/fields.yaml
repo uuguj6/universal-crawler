@@ -1,0 +1,20 @@
+---
+fields:
+  发送时间:
+    selector: "send_time"
+    type: "jsonpath"
+  弹幕内容:
+    selector: "text"
+    type: "jsonpath"
+  出现时间(秒):
+    selector: "dm_time"
+    type: "jsonpath"
+  颜色:
+    selector: "color"
+    type: "jsonpath"
+  字体大小:
+    selector: "font_size"
+    type: "jsonpath"
+  模式:
+    selector: "mode"
+    type: "jsonpath"

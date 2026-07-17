@@ -1,0 +1,42 @@
+---
+fields:
+  标题:
+    selector: "display_title"
+    type: "jsonpath"
+  作者:
+    selector: "author.nickname"
+    type: "jsonpath"
+  作者ID:
+    selector: "author.user_id"
+    type: "jsonpath"
+  点赞:
+    selector: "interact_info.liked_count"
+    type: "jsonpath"
+  收藏:
+    selector: "interact_info.collected_count"
+    type: "jsonpath"
+  评论:
+    selector: "interact_info.comment_count"
+    type: "jsonpath"
+  发布时间:
+    selector: "time"
+    type: "jsonpath"
+  笔记ID:
+    selector: "id"
+    type: "jsonpath"
+  正文:
+    selector: "display_title"
+    type: "jsonpath"
+  图片列表:
+    selector: "image_list[].url"
+    type: "jsonpath"
+  笔记类型:
+    selector: "note_card.type"
+    type: "jsonpath"
+  标签:
+    selector: "tag_list[].name"
+    type: "jsonpath"
+  链接:
+    selector: "id"
+    type: "jsonpath"
+---

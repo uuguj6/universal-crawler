@@ -1,0 +1,16 @@
+---
+name: "Bilibili弹幕"
+entry_url: "https://www.bilibili.com/video/BV1wkZhBMEFF/"
+js_render: false
+proxy: ""
+headers:
+  Referer: "https://www.bilibili.com/"
+  User-Agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+pagination:
+  type: "url_params"
+  param_name: "segment_index"
+  start_from: 1
+  max_pages: 1
+delay_range: [1, 2]
+output:
+  format: "excel"

@@ -1,0 +1,53 @@
+# Universal Crawler — 项目索引
+
+> 此文件是项目唯一目录。始终反映当前仓库状态。
+> 新增正式文档时须登记到此文件。一律使用相对路径。
+
+---
+
+## 根级文档
+
+| 文件 | 职责 |
+|------|------|
+| `README.md` | 项目快速入门与使用说明 |
+| `CLAUDE.md` | 项目宪法（铁律） |
+
+## memory/（项目记忆系统）
+
+| 文件 | 职责 |
+|------|------|
+| `memory/README.md` | 记忆系统概述与维护规则 |
+| `memory/PROJECT_CONTEXT.md` | 项目事实入口（长周期知识） |
+| `memory/PROJECT_INDEX.yaml` | 本文件 — 项目唯一目录 |
+| `memory/HANDOFF.md` | 当前工作与协作规则（短周期知识） |
+| `memory/QUICK_START.md` | AI/开发者首次进入指引 |
+| `memory/AI_GUIDE.md` | AI 通用行为准则 |
+
+## docs/（正式文档）
+
+| 文件 | 职责 |
+|------|------|
+| `docs/Product_Vision.md` | 产品白皮书 — 永久生效 |
+| `docs/Architecture_Blueprint.md` | 架构蓝图 — 永久生效 |
+| `docs/V1_Beta_Review.md` | V1 Beta 评审报告 |
+| `docs/User_Experience_Design.md` | 用户体验设计文档 |
+| `docs/Integration_Report.md` | 系统集成报告 |
+| `docs/System_Runtime_Report.md` | 运行时报告 |
+| `docs/AI_Project_Context_Report.md` | AI Context System V1 建设报告 |
+| `docs/Memory_System_Refactor_Report.md` | 记忆系统重构报告 |
+| `docs/Memory_System_Optimization_Report.md` | 记忆系统优化报告 |
+| `docs/Production_Acceptance_Test_Report.md` | 生产验收测试报告 |
+| `docs/Release_Candidate_Audit.md` | RC 审计报告 |
+| `docs/Hotfix_1_Report.md` | Hotfix 1 报告 |
+| `docs/Interactive_CLI_Implementation_Report.md` | 交互式 CLI 实现报告 |
+| `docs/Plugin_Runtime_Migration_Plan.md` | 运行时迁移计划 |
+| `docs/Plugin_Runtime_Migration_Report.md` | 运行时迁移报告 |
+| `docs/Runtime_Unification_Report.md` | 运行时统一报告 |
+| `docs/Sprint1_Runtime_Completion_Report.md` | Sprint 1 运行时完成报告 |
+| `docs/RC_Test_Report.md` | RC 测试报告 |
+| `docs/Real_World_Validation_Report.md` | 真实场景验证报告 |
+| `docs/Site_Test_Report_bilibili.md` | Bilibili 站点测试报告 |
+| `docs/Site_Test_Report_generic_html.md` | 通用 HTML 站点测试报告 |
+| `docs/Site_Test_Report_gov_data.md` | 政府数据站点测试报告 |
+| `docs/Site_Test_Report_xiaohongshu.md` | 小红书站点测试报告 |
+| `docs/Site_Test_Report_zhihu.md` | 知乎站点测试报告 |

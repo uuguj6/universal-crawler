@@ -1,0 +1,17 @@
+---
+name: "小红书搜索"
+entry_url: "https://www.xiaohongshu.com/search_result?keyword={keyword}"
+js_render: true
+headers:
+  Referer: "https://www.xiaohongshu.com/"
+pagination:
+  type: "api"           # API翻页（page参数）
+  param_name: "page"
+  start_from: 1
+  max_pages: 5
+  page_size: 20
+delay_range: [2, 4]
+cookie_file: "config/cookies.json"  # 从浏览器导出的Cookie（JSON格式）
+output:
+  format: "excel"
+---

@@ -1,0 +1,68 @@
+# ── Python ─────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+*.so
+
+# ── Virtual environment ─────────────────────────────────────────
+venv/
+.venv/
+env/
+.env/
+virtualenv/
+
+# ── Environment ─────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+
+# ── IDE / Editor ────────────────────────────────────────────────
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# ── Testing ─────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+coverage.xml
+*.cover
+
+# ── Project: Runtime files ─────────────────────────────────────
+logs/
+data/
+.context/
+*.bak
+*.new
+*.xlsx
+*.csv
+*.json
+config/cookies.txt
+
+# ── Project: Test artifacts ─────────────────────────────────────
+sites/_test_*/
+sites/test/
+sites/测试/
+sites/测试站点/
+sites/quotes/
+sites/rc_quotes/
+
+# ── Project: Data exports in root ───────────────────────────────
+/Bilibili弹幕_*.xlsx
+/my_export.json
+/pat_results_*.json
+/测试_*.csv
+/测试导出_*.*
+/pat_runner.py
+/pat_runner_v2.py
+/douban_top250_config.md
+Universal_Crawler_完整技术总结.md

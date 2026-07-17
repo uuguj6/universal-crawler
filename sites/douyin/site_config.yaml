@@ -1,0 +1,61 @@
+---
+name: "抖音搜索"
+entry_url: "https://www.douyin.com/search/率土之滨?type=video"
+js_render:
+  enabled: true
+  wait_time: 3
+  scroll: false            # 使用API方案，不需要DOM滚动
+pagination:
+  type: "api_offset"
+  page_size: 20
+  max_pages: 5             # 最多翻5页，即100条
+delay_range: [3, 5]
+output:
+  format: "excel"
+strategy:
+  method: "api_only"       # 仅使用API方案，不走DOM解析
+  batch_mode: true
+  stop_on_captcha: true
+  stop_on_error: true
+  no_retry: true
+  cookie_file: "config/cookies.txt"
+
+# ============================================================
+# 抖音搜索 API 接口文档（固化配置）
+# ============================================================
+# 接口: 抖音搜索视频API
+# 端点: GET /aweme/v1/web/search/item/
+# 完整URL: https://www.douyin.com/aweme/v1/web/search/item/
+#
+# 请求参数:
+#   device_platform: webapp        # 固定值
+#   aid: 6383                      # App ID，固定值
+#   channel: channel_pc_web        # 渠道标识
+#   search_channel: aweme_video_search  # 搜索类型（视频搜索）
+#   keyword: <搜索关键词>          # URL编码
+#   search_source: normal_search   # 搜索来源
+#   offset: 0                      # 偏移量（分页用：0,20,40,60...）
+#   count: 20                      # 每页条数，最大20
+#   sort_type: 0                   # 排序：0=综合(热门) 1=最多点赞 2=最新
+#
+# 请求头:
+#   Cookie: 需登录sessionid
+#   Referer: https://www.douyin.com/search/<关键词>
+#   Accept: application/json
+#
+# 响应:
+#   status_code: 0                 # 0=成功，非0=失败
+#   data[]: 视频列表
+#     aweme_info.desc             # 视频标题
+#     aweme_info.text_extra[].hashtag_name  # 话题标签
+#     aweme_info.statistics.digg_count      # 点赞数
+#     aweme_info.statistics.comment_count   # 评论数
+#     aweme_info.statistics.collect_count   # 收藏数
+#     aweme_info.aweme_id                  # 视频ID（拼链接）
+#     aweme_info.author.nickname           # 作者昵称
+#     aweme_info.images / image_post_info  # 为空则为视频，非空为图文
+#
+# 前置条件:
+#   - 需要登录Cookie（含sessionid/uid_tt/sid_tt等）
+#   - Cookie存放在 config/cookies.txt（JSON格式，支持Cookie-Editor导出）
+# ============================================================

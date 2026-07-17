@@ -1,0 +1,7 @@
+# cookies.example.txt — Cookie 文件模板
+# 将浏览器导出的 cookies JSON 放入此文件。
+#
+# JSON 数组格式：
+# [
+#   {"domain": ".example.com", "name": "sessionid", "value": "your_token", "path": "/", "secure": true}
+# ]
